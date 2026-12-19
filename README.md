@@ -9,9 +9,11 @@ CourseDesk is a responsive, client-side academic assignment management dashboard
 
 ## Live Deployment
 
-- **Deployment URL:** _Add your deployed Vercel or Netlify link here after publishing._
-- Both [`vercel.json`](./vercel.json) and [`public/_redirects`](./public/_redirects) are included so direct navigation and browser refreshes on nested routes work out of the box.
+- **Live Demo:** https://course-desk-plum.vercel.app
+- **GitHub Repository:** https://github.com/Krishna-007-ninja/CourseDesk
 
+Both `vercel.json` and `public/_redirects` are included to support
+direct navigation and browser refreshes on nested routes.
 ---
 
 ## Key Features
