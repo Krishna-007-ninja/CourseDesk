@@ -165,9 +165,7 @@ export function Login() {
               </div>
             </div>
 
-            <p className="mt-4 text-center text-xs text-[#64748B] dark:text-[#94A3B8]">
-              Changes persist in your browser&apos;s localStorage. Switch accounts anytime to see real-time updates between professor and student views.
-            </p>
+            
           </div>
         </main>
 
