@@ -222,20 +222,32 @@ The application is deployed using Vercel.
 
 The project uses the `frontend` directory as its deployment root directory. Vite generates the production build inside the `frontend/dist` directory.
 
-##  Screenshots & Demo
+## Screenshots
 
-Screenshots or GIFs demonstrating the following workflows:
+### Login Page
+![Login Page](frontend/public/screenshots/login.png)
 
-- Login and registration.
-- Professor dashboard and assignment management.
-- Student dashboard and assignment details.
-- Group creation and joining.
-- Individual submission acknowledgement.
-- Group submission acknowledgement.
+### Registration Page
+![Login Page](frontend/public/screenshots/registration.png)
 
-**Demo Video:** Add a link to the Round 2 walkthrough video showing both Professor and Student workflows, including group submission.
+### Professor Dashboard
+![Professor Dashboard](frontend/public/screenshots/professor-dashboard.png)
 
-## 🎯 Project Objective
+### Student Dashboard
+![Student Dashboard](frontend/public/screenshots/student-dashboard.png)
+
+### Assignment Management
+![Assignment Management](frontend/public/screenshots/assignment-edit.png)
+
+### My Assignment
+![Group Submission](frontend/public/screenshots/my-assignment.png)
+
+**Demo Video:** 
+The project demonstration video covers both Student and Professor workflows, including assignment management, individual submission, group creation, and group submission.
+
+Video Link: https://drive.google.com/file/d/1enPxcVU7YNTfIsk9szXKkAFBvUqFvtDk/view?usp=sharing
+
+##  Project Objective
 
 The objective of CourseDesk is to demonstrate how a role-based academic dashboard can simplify assignment distribution, submission tracking, and group collaboration through a responsive and interactive frontend interface.
 
