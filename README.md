@@ -8,9 +8,11 @@ This project was developed as part of the **Joineazy Frontend Intern Assignment 
 
 ## 🔗 Project Links
 
-- **Live Demo:** https://course-desk-plum.vercel.app
+## Live Demo
+
+- **Live Application:** https://course-desk-chi.vercel.app/
 - **GitHub Repository:** https://github.com/Krishna-007-ninja/CourseDesk
-- **Demo Video:** Add the recorded demo video link here.
+- **Demo Video:** https://drive.google.com/file/d/1enPxcVU7YNTfIsk9szXKkAFBvUqFvtDk/view?usp=sharing
 
 ##  Features
 
